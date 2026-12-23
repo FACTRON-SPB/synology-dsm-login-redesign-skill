@@ -6,6 +6,7 @@ Record real observations and mark untested items as untested.
 |---|---|
 | Asset loading | Local/existing allowed origins only; no unnecessary calls; coherent gzip/plain if present |
 | Branding | User-approved art/logo/colors, native login still clearly identifiable |
+| Browser-tab icon (if requested) | Owner-approved symbol, readable at 16/32 px; all declared icon resources served with correct bytes/type/size; clean browser context confirms appearance; native login unchanged |
 | Desktop/mobile | Viewports e.g. 1440×900, 1920×1080, 390×844, 320px width and short-height; no clipping/overflow |
 | Inputs | Genuine native user/password/options controls retained; readable focus/placeholder and errors |
 | Keyboard | Tab, enter, back, native focus indicators, reasonable touch targets |

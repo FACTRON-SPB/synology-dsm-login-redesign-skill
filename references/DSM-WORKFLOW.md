@@ -20,6 +20,10 @@ Before an authorized change, store a restricted verified snapshot of every affec
 
 Validate the appearance and native controls in a disposable browser before committing any server-side changes. For approved rollout, recheck current hashes and metadata immediately before installing. Preserve owner/group/mode, use atomic per-file replacement of verified staged assets, and keep compressed and uncompressed bytes consistent. Restore all affected files if any step fails; avoid service restarts and unrelated configuration changes. Force reload/check the actual served assets in a clean browser.
 
+## Optional browser favicon
+
+For icon-only changes, follow [Favicon workflow](FAVICON.md). Do not modify the login bundles solely to change tab graphics. On a given build there may be multiple favicon resources and shared icons for shortcuts or the desktop. Inspect the live markup and confirm scope with the owner first.
+
 ## Rollback and upgrade
 
 If the user cannot sign in, stock appearance flashes unexpectedly, an auth option disappears, errors are unreadable, or checks fail: restore all affected files from the verified known-good snapshot for that exact build using the independent admin route. Verify hashes, metadata, decompressed bytes, and native login. Leave the existing authenticated recovery session open until the owner confirms success.
