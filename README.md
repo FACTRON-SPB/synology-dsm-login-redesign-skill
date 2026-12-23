@@ -1,6 +1,6 @@
 # Synology DSM Login Redesign Skill
 
-A reusable, design-neutral skill for AI coding assistants to personalize the **genuine** Synology DSM welcome/login screen on a NAS the owner administers. It contains no preset brand, background image, credentials, or vendor bundles.
+Give your Synology NAS a login screen that feels like yours. With this skill, your AI agent turns your ideas into a personalized DSM welcome page. Choose your own background, colors, logo and layout while keeping Synology’s original sign-in and two-factor authentication intact.
 
 ## What the skill does
 
