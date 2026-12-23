@@ -1,0 +1,14 @@
+__pycache__/
+.env
+.env.*
+*.pem
+*.key
+*.log
+*.gz
+stock/
+vendor/
+backup/
+backups/
+candidate/
+staging/
+output/

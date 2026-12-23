@@ -1,0 +1,3 @@
+# Maintainer guidance
+
+Start with SKILL.md. Keep the skill design-neutral and platform-specific only where evidence warrants. Native DSM authentication, MFA, recovery and security notices are mandatory boundaries. No examples using real login forms or identity harvesting; offline previews use inert decorative placeholders. No host addresses, credential files, personal imagery, vendor assets, secrets, logs or private environment data in public content. Prefer supported DSM Login Portal features; independent recovery and explicit owner approval are required before editing a live system. Test changed scripts with synthetic fixtures and maintain the changelog.
